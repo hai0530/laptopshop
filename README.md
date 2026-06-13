@@ -431,10 +431,10 @@ docker run -p 8080:8080 \
 
 ### Người dùng quản trị
 
-- **Email**: `vuhoang5053@gmail.com`
+- **Email**: `haihoang19cm@gmail.com`
 - **Mật khẩu**: (đã mã hóa trong cơ sở dữ liệu)
 - **Vai trò**: ADMIN
-- **Họ tên**: Vũ Đình Hoàng
+- **Họ tên**: Hoàng Đức Hải
 
 ### Người dùng thường
 
